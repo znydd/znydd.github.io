@@ -13,23 +13,16 @@ projectCategoryButtons.forEach((button) => {
             const panel = document.getElementById(categoryButton.getAttribute("aria-controls"));
 
             categoryButton.setAttribute("aria-pressed", String(selected));
-            panel.hidden = !selected;
+            panel.classList.toggle("invisible", !selected);
+            panel.classList.toggle("pointer-events-none", !selected);
+            panel.classList.toggle("select-none", !selected);
+            panel.inert = !selected;
+
+            if (selected) {
+                panel.removeAttribute("aria-hidden");
+            } else {
+                panel.setAttribute("aria-hidden", "true");
+            }
         });
-    });
-});
-
-document.querySelectorAll("#research-projects details").forEach((project) => {
-    const summary = project.querySelector("summary");
-
-    summary.addEventListener("pointerenter", (event) => {
-        if (event.pointerType === "mouse") {
-            project.open = true;
-        }
-    });
-
-    project.addEventListener("pointerleave", (event) => {
-        if (event.pointerType === "mouse") {
-            project.open = false;
-        }
     });
 });
