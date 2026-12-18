@@ -6,6 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Znyd</title>
 
+    <link rel="icon" type="image/png" href="./assets/images/favicon.png" />
+    <link rel="apple-touch-icon" href="./assets/images/favicon.png" />
     <link rel="stylesheet" href="./assets/styles.css" />
     <script src="./assets/main.js" defer></script>
 </head>
@@ -32,10 +34,10 @@
                     </td>
                 </tr>
                 <tr>
-                    <td colspan="2">I love training AI models. I believe AI will cure all diseases and end food shortages.</td>
+                    <td colspan="2">I love training AI models. I believe AI will cure all diseases and save our planet.</td>
                 </tr>
                 <tr>
-                    <td>Quality! Quality! Quality!<br>Quantity</td>
+                    <td>I'm sort of a quality freak.<br>Plz don't hate me.</td>
                     <td class="w-48">I live in Dhaka,<br>Bangladesh 🇧🇩</td>
                 </tr>
             </tbody>
@@ -63,10 +65,10 @@
                 </div>
             </div>
             <p class="col-span-2 border-t-2 border-white p-3">
-                I love training AI models. I believe AI will cure all diseases and end food shortages.
+                I love training AI models. I believe AI will cure all diseases and save our planet.
             </p>
             <div class="col-span-2 grid grid-cols-[minmax(0,1fr)_max-content] border-t-2 border-white">
-                <p class="p-3">Quality! Quality! Quality!<br>Quantity</p>
+                <p class="p-3">I'm sort of a quality freak.<br>Plz don't hate me.</p>
                 <p class="border-l-2 border-white p-3">Dhaka,<br>Bangladesh 🇧🇩</p>
             </div>
         </header>
@@ -96,9 +98,12 @@
                 <summary
                     class="group/summary flex cursor-pointer list-none items-center justify-between gap-3 pb-1 text-lg select-none [&::-webkit-details-marker]:hidden">
                     <div class="min-w-0">
-                        <img src="./assets/images/qoarq-logo.svg" alt="" width="24" height="24"
-                            class="mr-2 inline-block size-6 align-middle"><strong>Qoarq</strong> - <strong>Founding
-                            Engineer</strong>
+                        <a href="https://qoarq.com" target="_blank" rel="noopener noreferrer"
+                            class="group/qoarq" aria-label="Qoarq website"><img
+                                src="./assets/images/qoarq-logo.svg" alt="" width="24" height="24"
+                                class="mr-2 inline-block size-6 align-middle"><strong
+                                class="group-hover/qoarq:underline">Qoarq</strong></a> -
+                        <strong>Founding Engineer</strong>
                         <span class="block sm:inline">(April 2026 - Present)</span>
                     </div>
                     <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"
@@ -134,6 +139,10 @@
                             an AI-assisted learning platform with interactive SVG animations. Currently in development.<br>
                         </div>
                     </div>
+                </div>
+                <div class="pl-3 pt-2 text-sm">
+                    [<a href="https://qoarq.com" class="text-blue-400 hover:underline" target="_blank"
+                        rel="noopener noreferrer" aria-label="Qoarq live website">qoarq.com</a>]
                 </div>
             </details>
         </div>
@@ -379,8 +388,8 @@
                                 <div class="min-w-0">
                                     <strong class="text-base text-white">Payra</strong>
                                     <span class="hidden text-neutral-500 sm:inline"> • </span>
-                                    <span class="block text-sm text-neutral-200 sm:inline">Personal SMS scheduling
-                                        platform for Bangladesh.</span>
+                                    <span class="block text-sm text-neutral-200 sm:inline">Schedule personal SMS with AI
+                                        for Bangladesh.</span>
                                 </div>
                             </div>
                             <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor"
@@ -389,16 +398,27 @@
                                 <path d="M4 6l4 4 4-4" stroke-linecap="round" stroke-linejoin="round" />
                             </svg>
                         </summary>
-                        <div class="pl-10 pb-2 text-sm text-white">
-                            <div>
-                                Schedule SMS ahead of time from the web and track message history. Instead of relying on
-                                third-party SMS APIs, it turns an Android phone into an SMS server that sends messages
-                                directly using its SIM card.
+                        <div class="pl-10 pb-3 pt-1 text-sm text-white">
+                            <div
+                                class="relative overflow-hidden rounded-lg border border-neutral-700 bg-neutral-950">
+                                <img src="./assets/images/payra_dark.png" alt="Payra dark mode preview" width="1914"
+                                    height="1033" class="block h-auto w-full" loading="lazy">
+                                <img src="./assets/images/payra_light.png" alt="Payra light mode preview" width="1914"
+                                    height="1033"
+                                    class="payra-theme-swap absolute inset-0 h-full w-full object-cover"
+                                    loading="lazy">
                             </div>
-                            <div class="mt-1.5">
-                                [<a href="https://github.com/ZiniaResearch/payra"
-                                    class="text-blue-400 hover:underline" aria-label="Payra on GitHub" target="_blank"
-                                    rel="noopener noreferrer">GitHub</a>]
+                            <div class="mt-2.5">
+                                Schedule personal SMS in Bangladesh from the web or any AI agent via its built-in MCP
+                                server, delivered through an SMS API or a self-hosted Android SIM gateway.
+                            </div>
+                            <div class="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1">
+                                <span>[<a href="https://payra.znyd.me" class="text-blue-400 hover:underline"
+                                        aria-label="Payra live link" target="_blank"
+                                        rel="noopener noreferrer">Live Link</a>]</span>
+                                <span>[<a href="https://github.com/BravikResearch/payra"
+                                        class="text-blue-400 hover:underline" aria-label="Payra on GitHub"
+                                        target="_blank" rel="noopener noreferrer">GitHub</a>]</span>
                             </div>
                         </div>
                     </details>
@@ -421,15 +441,24 @@
                                 <path d="M4 6l4 4 4-4" stroke-linecap="round" stroke-linejoin="round" />
                             </svg>
                         </summary>
-                        <div class="pl-10 pb-2 text-sm text-white">
-                            <div>
-                                An offline-first PWA for BRACU students to share class routines and find common free
-                                time, with local storage and no signup.
+                        <div class="pl-10 pb-3 pt-1 text-sm text-white">
+                            <div
+                                class="flex justify-center overflow-hidden rounded-lg border border-neutral-700 bg-neutral-950 p-3">
+                                <img src="./assets/images/meet-when.jpg" alt="Meet When app screenshot" width="1080"
+                                    height="2160" class="max-h-96 w-auto rounded-md border border-neutral-800"
+                                    loading="lazy">
                             </div>
-                            <div class="mt-1.5">
-                                [<a href="https://github.com/znydd/meet-when" class="text-blue-400 hover:underline"
-                                    aria-label="Meet When on GitHub" target="_blank"
-                                    rel="noopener noreferrer">GitHub</a>]
+                            <div class="mt-2.5">
+                                Offline-first PWA for BRACU students to share class routines and find common free time
+                                with local storage and no signup.
+                            </div>
+                            <div class="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1">
+                                <span>[<a href="https://znyd.me/meet-when/" class="text-blue-400 hover:underline"
+                                        aria-label="Meet When live link" target="_blank"
+                                        rel="noopener noreferrer">Live Link</a>]</span>
+                                <span>[<a href="https://github.com/znydd/meet-when"
+                                        class="text-blue-400 hover:underline" aria-label="Meet When on GitHub"
+                                        target="_blank" rel="noopener noreferrer">GitHub</a>]</span>
                             </div>
                         </div>
                     </details>
@@ -452,14 +481,22 @@
                                 <path d="M4 6l4 4 4-4" stroke-linecap="round" stroke-linejoin="round" />
                             </svg>
                         </summary>
-                        <div class="pl-10 pb-2 text-sm text-white">
-                            <div>
-                                A Chrome extension that downloads GIFs from Google Images previews with one click.
+                        <div class="pl-10 pb-3 pt-1 text-sm text-white">
+                            <div class="overflow-hidden rounded-lg border border-neutral-700 bg-neutral-950">
+                                <img src="./assets/images/copy_demo.gif" alt="Copy Gif extension demo" width="720"
+                                    height="405" class="block h-auto w-full" loading="lazy">
                             </div>
-                            <div class="mt-1.5">
-                                [<a href="https://github.com/znydd/copy-gif" class="text-blue-400 hover:underline"
-                                    aria-label="Copy Gif on GitHub" target="_blank"
-                                    rel="noopener noreferrer">GitHub</a>]
+                            <div class="mt-2.5">
+                                Chrome extension that downloads GIFs straight from Google Images previews in one click.
+                            </div>
+                            <div class="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1">
+                                <span>[<a
+                                        href="https://chromewebstore.google.com/detail/hmnhdleklmmicblegcjhnlkacbjngfgd"
+                                        class="text-blue-400 hover:underline" aria-label="Copy Gif on Chrome Web Store"
+                                        target="_blank" rel="noopener noreferrer">Live Link</a>]</span>
+                                <span>[<a href="https://github.com/znydd/copy-gif"
+                                        class="text-blue-400 hover:underline" aria-label="Copy Gif on GitHub"
+                                        target="_blank" rel="noopener noreferrer">GitHub</a>]</span>
                             </div>
                         </div>
                     </details>
@@ -482,15 +519,24 @@
                                 <path d="M4 6l4 4 4-4" stroke-linecap="round" stroke-linejoin="round" />
                             </svg>
                         </summary>
-                        <div class="pl-10 pb-2 text-sm text-white">
-                            <div>
-                                A Chrome extension that blocks distracting URL patterns, intercepts SPA navigation and
-                                adds friction before unblocking urls/websites.
+                        <div class="pl-10 pb-3 pt-1 text-sm text-white">
+                            <div class="overflow-hidden rounded-lg border border-neutral-700 bg-neutral-950">
+                                <img src="./assets/images/founder_mode.png" alt="Founder Mode extension screenshot"
+                                    width="1332" height="794" class="block h-auto w-full" loading="lazy">
                             </div>
-                            <div class="mt-1.5">
-                                [<a href="https://github.com/znydd/founder-mode" class="text-blue-400 hover:underline"
-                                    aria-label="Founder Mode on GitHub" target="_blank"
-                                    rel="noopener noreferrer">GitHub</a>]
+                            <div class="mt-2.5">
+                                Chrome extension that hides short-form feeds, blocks distracting URLs, and adds
+                                friction before unblocking.
+                            </div>
+                            <div class="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1">
+                                <span>[<a
+                                        href="https://chromewebstore.google.com/detail/kfpmbjjnpbhmdadpefabjfcmgdpgmegf"
+                                        class="text-blue-400 hover:underline"
+                                        aria-label="Founder Mode on Chrome Web Store" target="_blank"
+                                        rel="noopener noreferrer">Live Link</a>]</span>
+                                <span>[<a href="https://github.com/znydd/founder-mode"
+                                        class="text-blue-400 hover:underline" aria-label="Founder Mode on GitHub"
+                                        target="_blank" rel="noopener noreferrer">GitHub</a>]</span>
                             </div>
                         </div>
                     </details>

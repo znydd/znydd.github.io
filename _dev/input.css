@@ -5,3 +5,28 @@
 @theme {
     --font-mono: "Geist Mono", monospace;
 }
+
+@keyframes payra-theme-swap {
+    0%,
+    40% {
+        opacity: 0;
+    }
+    50%,
+    90% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+    }
+}
+
+.payra-theme-swap {
+    animation: payra-theme-swap 8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .payra-theme-swap {
+        animation: none;
+        opacity: 0;
+    }
+}

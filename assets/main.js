@@ -26,3 +26,9 @@ projectCategoryButtons.forEach((button) => {
         });
     });
 });
+
+document.querySelectorAll("summary a").forEach((link) => {
+    link.addEventListener("click", (event) => {
+        event.stopPropagation();
+    });
+});
