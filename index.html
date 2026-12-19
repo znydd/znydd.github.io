@@ -1,7 +1,6 @@
 <!doctype html>
 <html lang="en">
-
-<head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Znyd</title>
@@ -10,606 +9,1100 @@
     <link rel="apple-touch-icon" href="./assets/images/favicon.png" />
     <link rel="stylesheet" href="./assets/styles.css" />
     <script src="./assets/main.js" defer></script>
-</head>
+  </head>
 
-<body class="flex flex-col min-h-screen items-center bg-black font-mono">
-    <div class="w-full max-w-3xl py-5 px-3 bg-black text-white
-            [&_td]:border-2 [&_th]:border-2 [&_td]:p-3 [&_th]:p-3">
-        <table class="hidden sm:table w-full border-collapse border-2 border-white">
-            <tbody>
-                <tr>
-                    <td rowspan="3" class="w-58.5 align-middle p-2!">
-                        <img src="./assets/images/profile.png" alt="Znyd's profile photo" width="1254" height="1254"
-                            class="block h-auto w-54">
-                    </td>
-                    <td colspan="2" class="text-2xl font-bold">
-                        Jonayed Kader Nabil / Znyd
-                        <div class="mt-2 flex flex-wrap gap-3 text-sm font-normal">
-                            <span>[<a href="https://github.com/znydd" class="text-blue-400 hover:underline"
-                                    target="_blank" rel="noopener noreferrer">GitHub</a>]</span>
-                            <span>[<a href="https://x.com/znyd_x" class="text-blue-400 hover:underline"
-                                    target="_blank" rel="noopener noreferrer">Twitter/X</a>]</span>
-                            <span>[<span class="text-blue-400">LinkedIn</span>]</span>
-                        </div>
-                    </td>
-                </tr>
-                <tr>
-                    <td colspan="2">I love training AI models. I believe AI will cure all diseases and save our planet.</td>
-                </tr>
-                <tr>
-                    <td>I'm sort of a quality freak.<br>Plz don't hate me.</td>
-                    <td class="w-48">I live in Dhaka,<br>Bangladesh 🇧🇩</td>
-                </tr>
-            </tbody>
-        </table>
+  <body class="flex flex-col min-h-screen items-center bg-black font-mono">
+    <div
+      class="w-full max-w-3xl py-5 px-3 bg-black text-white [&_td]:border-2 [&_th]:border-2 [&_td]:p-3 [&_th]:p-3"
+    >
+      <table
+        class="hidden sm:table w-full border-collapse border-2 border-white"
+      >
+        <tbody>
+          <tr>
+            <td rowspan="3" class="w-58.5 align-middle p-2!">
+              <img
+                src="./assets/images/profile.png"
+                alt="Znyd's profile photo"
+                width="1254"
+                height="1254"
+                class="block h-auto w-54"
+              />
+            </td>
+            <td colspan="2" class="text-2xl font-bold">
+              Jonayed Kader Nabil / Znyd
+              <div class="mt-2 flex flex-wrap gap-3 text-sm font-normal">
+                <span
+                  >[<a
+                    href="https://github.com/znydd"
+                    class="text-blue-400 hover:underline"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >GitHub</a
+                  >]</span
+                >
+                <span
+                  >[<a
+                    href="https://x.com/znyd_x"
+                    class="text-blue-400 hover:underline"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Twitter/X</a
+                  >]</span
+                >
+                <span>[<span class="text-blue-400">LinkedIn</span>]</span>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td colspan="2">
+              I love training AI models. I believe AI will cure all diseases and
+              save our planet.
+            </td>
+          </tr>
+          <tr>
+            <td>I'm sort of a quality freak.<br />Plz don't hate me.</td>
+            <td class="w-48">I live in Dhaka,<br />Bangladesh 🇧🇩</td>
+          </tr>
+        </tbody>
+      </table>
 
-        <header class="grid grid-cols-[168px_minmax(0,1fr)] border-2 border-white text-sm sm:hidden">
-            <div class="p-3">
-                <img src="./assets/images/profile.png" alt="Znyd's profile photo" width="1254" height="1254"
-                    class="block h-auto w-36">
-            </div>
-            <div class="@container min-w-0 py-3 pr-3">
-                <h1 class="-mr-3 font-bold leading-snug">
-                    <span class="block whitespace-nowrap text-[min(1.25rem,9.6cqw)] tracking-tight">Jonayed Kader
-                        Nabil</span>
-                    <span class="mt-1 block text-sm font-normal">/ Znyd</span>
-                </h1>
-                <div class="mt-2 flex flex-wrap gap-x-2 gap-y-1 text-sm">
-                    <span class="whitespace-nowrap">[<a href="https://github.com/znydd"
-                            class="text-blue-400 hover:underline" target="_blank"
-                            rel="noopener noreferrer">GitHub</a>]</span>
-                    <span class="whitespace-nowrap">[<a href="https://x.com/znyd_x"
-                            class="text-blue-400 hover:underline" target="_blank"
-                            rel="noopener noreferrer">X</a>]</span>
-                    <span class="whitespace-nowrap">[<span class="text-blue-400">LinkedIn</span>]</span>
-                </div>
-            </div>
-            <p class="col-span-2 border-t-2 border-white p-3">
-                I love training AI models. I believe AI will cure all diseases and save our planet.
-            </p>
-            <div class="col-span-2 grid grid-cols-[minmax(0,1fr)_max-content] border-t-2 border-white">
-                <p class="p-3">I'm sort of a quality freak.<br>Plz don't hate me.</p>
-                <p class="border-l-2 border-white p-3">Dhaka,<br>Bangladesh 🇧🇩</p>
-            </div>
-        </header>
-
-        <!-- Navigation -->
-        <nav class="mt-8 flex flex-wrap gap-3 text-sm font-bold" aria-label="Portfolio sections">
-            <a href="#Projects" class="cursor-pointer border-2 border-white px-2 py-1 hover:bg-white hover:text-black
-                    active:translate-x-0.5 active:translate-y-0.5">
-                PROJECTS
-            </a>
-            <button type="button" disabled class="cursor-not-allowed border-2 border-white px-2 py-1">
-                BLOGS
-            </button>
-        </nav>
-
-        <!-- Education Section -->
-        <div class="pt-6 pb-1.5 font-bold text-xl">EDUCATION:</div>
-        <div>In 2026, I graduated from <strong>BRAC University</strong> in <strong>Computer Science and Engineering
-                (CSE)</strong> with <strong>Highest Distinction</strong>
-            (CGPA: <strong>3.85</strong>/4.00)
+      <header
+        class="grid grid-cols-[168px_minmax(0,1fr)] border-2 border-white text-sm sm:hidden"
+      >
+        <div class="p-3">
+          <img
+            src="./assets/images/profile.png"
+            alt="Znyd's profile photo"
+            width="1254"
+            height="1254"
+            class="block h-auto w-36"
+          />
         </div>
+        <div class="@container min-w-0 py-3 pr-3">
+          <h1 class="-mr-3 font-bold leading-snug">
+            <span
+              class="block whitespace-nowrap text-[min(1.25rem,9.6cqw)] tracking-tight"
+              >Jonayed Kader Nabil</span
+            >
+            <span class="mt-1 block text-sm font-normal">/ Znyd</span>
+          </h1>
+          <div class="mt-2 flex flex-wrap gap-x-2 gap-y-1 text-sm">
+            <span class="whitespace-nowrap"
+              >[<a
+                href="https://github.com/znydd"
+                class="text-blue-400 hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub</a
+              >]</span
+            >
+            <span class="whitespace-nowrap"
+              >[<a
+                href="https://x.com/znyd_x"
+                class="text-blue-400 hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
+                >X</a
+              >]</span
+            >
+            <span class="whitespace-nowrap"
+              >[<span class="text-blue-400">LinkedIn</span>]</span
+            >
+          </div>
+        </div>
+        <p class="col-span-2 border-t-2 border-white p-3">
+          I love training AI models. I believe AI will cure all diseases and
+          save our planet.
+        </p>
+        <div
+          class="col-span-2 grid grid-cols-[minmax(0,1fr)_max-content] border-t-2 border-white"
+        >
+          <p class="p-3">
+            I'm sort of a quality freak.<br />Plz don't hate me.
+          </p>
+          <p class="border-l-2 border-white p-3">Dhaka,<br />Bangladesh 🇧🇩</p>
+        </div>
+      </header>
 
-        <!-- Experience -->
-        <div id="Experience">
-            <div class="pt-8 pb-1.5 font-bold text-xl">WORK:</div>
-            <details class="group">
+      <!-- Navigation -->
+      <nav
+        class="mt-8 flex flex-wrap gap-3 text-sm font-bold"
+        aria-label="Portfolio sections"
+      >
+        <a
+          href="#Projects"
+          class="cursor-pointer border-2 border-white px-2 py-1 hover:bg-white hover:text-black active:translate-x-0.5 active:translate-y-0.5"
+        >
+          PROJECTS
+        </a>
+        <button
+          type="button"
+          disabled
+          class="cursor-not-allowed border-2 border-white px-2 py-1"
+        >
+          BLOGS
+        </button>
+      </nav>
+
+      <!-- Education Section -->
+      <div class="pt-6 pb-1.5 font-bold text-xl">EDUCATION:</div>
+      <div>
+        In 2026, I graduated from <strong>BRAC University</strong> in
+        <strong>Computer Science and Engineering (CSE)</strong> with
+        <strong>Highest Distinction</strong> (CGPA: <strong>3.85</strong>/4.00)
+      </div>
+
+      <!-- Experience -->
+      <div id="Experience">
+        <div class="pt-8 pb-1.5 font-bold text-xl">WORK:</div>
+        <details class="group">
+          <summary
+            class="group/summary flex cursor-pointer list-none items-center justify-between gap-3 pb-1 text-lg select-none [&::-webkit-details-marker]:hidden"
+          >
+            <div class="min-w-0">
+              <a
+                href="https://qoarq.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="group/qoarq"
+                aria-label="Qoarq website"
+                ><img
+                  src="./assets/images/qoarq-logo.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  class="mr-2 inline-block size-6 align-middle"
+                /><strong class="group-hover/qoarq:underline">Qoarq</strong></a
+              >
+              -
+              <strong>Founding Engineer</strong>
+              <span class="block sm:inline">(April 2026 - Present)</span>
+            </div>
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 16 16"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              class="size-4 shrink-0 text-neutral-300 transition-transform duration-150 group-hover/summary:text-white group-open:rotate-180"
+            >
+              <path
+                d="M4 6l4 4 4-4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </summary>
+          <div class="pl-3 pt-1">
+            <div class="text-sm flex gap-2">
+              <strong>- </strong>
+              <div>
+                Architected and built the backend, database, real-time
+                messaging, notifications, CI/CD pipeline and improved UI perf of
+                an agency platform. [<a
+                  href="https://imran.qoarq.com/"
+                  class="text-blue-400 hover:underline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Agency platform website"
+                  >Link</a
+                >]<br />
+              </div>
+            </div>
+          </div>
+          <div class="pl-3 pt-2">
+            <div class="text-sm flex gap-2">
+              <strong>- </strong>
+              <div>
+                Built a school website with notice publishing system without a
+                database or backend to achieve $0 maintenance cost. [<a
+                  href="https://knsc.vercel.app/"
+                  class="text-blue-400 hover:underline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="School website"
+                  >Link</a
+                >]<br />
+              </div>
+            </div>
+          </div>
+          <div class="pl-3 pt-2">
+            <div class="text-sm flex gap-2">
+              <strong>- </strong>
+              <div>
+                Designed the core architecture and development workflows for an
+                AI-assisted learning platform with interactive SVG animations.
+                Currently in development.<br />
+              </div>
+            </div>
+          </div>
+          <div class="pl-3 pt-2 text-sm">
+            [<a
+              href="https://qoarq.com"
+              class="text-blue-400 hover:underline"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Qoarq live website"
+              >qoarq.com</a
+            >]
+          </div>
+        </details>
+      </div>
+
+      <!-- Projects-->
+      <div id="Projects">
+        <div
+          class="pt-8 pb-1.5 grid grid-cols-3 gap-2 font-bold text-xs sm:flex sm:flex-wrap sm:gap-3 sm:text-lg"
+          role="group"
+          aria-label="Project categories"
+        >
+          <button
+            id="software-projects-button"
+            type="button"
+            aria-controls="software-projects"
+            aria-pressed="true"
+            class="min-h-11 cursor-pointer border-2 border-white px-2 py-1.5 hover:bg-white hover:text-black aria-pressed:bg-white aria-pressed:text-black active:translate-x-0.5 active:translate-y-0.5"
+          >
+            SOFTWARE PROJECTS
+          </button>
+          <button
+            id="research-projects-button"
+            type="button"
+            aria-controls="research-projects"
+            aria-pressed="false"
+            class="min-h-11 cursor-pointer border-2 border-white px-2 py-1.5 hover:bg-white hover:text-black aria-pressed:bg-white aria-pressed:text-black active:translate-x-0.5 active:translate-y-0.5"
+          >
+            RESEARCH PROJECTS
+          </button>
+          <button
+            id="ongoing-projects-button"
+            type="button"
+            aria-controls="ongoing-projects"
+            aria-pressed="false"
+            class="min-h-11 cursor-pointer border-2 border-white px-2 py-1.5 hover:bg-white hover:text-black aria-pressed:bg-white aria-pressed:text-black active:translate-x-0.5 active:translate-y-0.5"
+          >
+            ONGOING PROJECTS
+          </button>
+        </div>
+        <div class="grid">
+          <div
+            id="ongoing-projects"
+            role="region"
+            aria-labelledby="ongoing-projects-button"
+            class="col-start-1 row-start-1 min-w-0 pt-2 invisible pointer-events-none select-none"
+            aria-hidden="true"
+            inert
+          >
+            <div class="space-y-1">
+              <details class="group">
                 <summary
-                    class="group/summary flex cursor-pointer list-none items-center justify-between gap-3 pb-1 text-lg select-none [&::-webkit-details-marker]:hidden">
+                  class="group/row flex cursor-pointer list-none items-center justify-between gap-3 py-2 select-none [&::-webkit-details-marker]:hidden"
+                >
+                  <div class="flex min-w-0 items-center gap-3">
+                    <span
+                      aria-hidden="true"
+                      class="inline-flex size-7 shrink-0 items-center justify-center rounded-md border border-neutral-500 bg-neutral-900 text-xs font-bold text-white"
+                      >B</span
+                    >
                     <div class="min-w-0">
-                        <a href="https://qoarq.com" target="_blank" rel="noopener noreferrer"
-                            class="group/qoarq" aria-label="Qoarq website"><img
-                                src="./assets/images/qoarq-logo.svg" alt="" width="24" height="24"
-                                class="mr-2 inline-block size-6 align-middle"><strong
-                                class="group-hover/qoarq:underline">Qoarq</strong></a> -
-                        <strong>Founding Engineer</strong>
-                        <span class="block sm:inline">(April 2026 - Present)</span>
+                      <strong class="text-base text-white">Bornik</strong>
+                      <span class="hidden text-neutral-500 sm:inline"> • </span>
+                      <span class="block text-sm text-neutral-200 sm:inline"
+                        >Bengali speech-to-text for regional dialects.</span
+                      >
                     </div>
-                    <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"
-                        class="size-4 shrink-0 text-neutral-300 transition-transform duration-150 group-hover/summary:text-white group-open:rotate-180">
-                        <path d="M4 6l4 4 4-4" stroke-linecap="round" stroke-linejoin="round" />
-                    </svg>
+                  </div>
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    class="size-4 shrink-0 text-neutral-300 transition-transform duration-150 group-hover/row:text-white group-open:rotate-180"
+                  >
+                    <path
+                      d="M4 6l4 4 4-4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
                 </summary>
-                <div class="pl-3 pt-1">
-                    <div class="text-sm flex gap-2">
-                        <strong>- </strong>
-                        <div>Architected and built the backend, database, real-time
-                            messaging, notifications, CI/CD pipeline and improved UI perf of an agency platform.
-                            [<a href="https://imran.qoarq.com/" class="text-blue-400 hover:underline" target="_blank"
-                                rel="noopener noreferrer" aria-label="Agency platform website">Link</a>]<br>
-                        </div>
+                <div class="pl-10 pb-2 text-sm text-white">
+                  <div>
+                    Bengali speech-to-text model focused on regional dialects.
+                  </div>
+                  <div class="mt-1.5">
+                    [<a
+                      href="https://github.com/ZentResearch/bornik"
+                      class="text-blue-400 hover:underline"
+                      aria-label="Bornik on GitHub"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >GitHub</a
+                    >]
+                  </div>
+                </div>
+              </details>
+            </div>
+          </div>
+          <div
+            id="research-projects"
+            role="region"
+            aria-labelledby="research-projects-button"
+            class="col-start-1 row-start-1 min-w-0 pt-2 invisible pointer-events-none select-none"
+            aria-hidden="true"
+            inert
+          >
+            <div class="space-y-1">
+              <details class="group">
+                <summary
+                  class="group/row flex cursor-pointer list-none items-center justify-between gap-3 py-2 select-none [&::-webkit-details-marker]:hidden"
+                >
+                  <div class="flex min-w-0 items-center gap-3">
+                    <span
+                      aria-hidden="true"
+                      class="inline-flex size-7 shrink-0 items-center justify-center rounded-md border border-neutral-500 bg-neutral-900 text-xs font-bold text-white"
+                      >M</span
+                    >
+                    <div class="min-w-0">
+                      <strong class="text-base text-white">Meow-former</strong>
+                      <span class="hidden text-neutral-500 sm:inline"> • </span>
+                      <span class="block text-sm text-neutral-200 sm:inline"
+                        >Pretraining GPT-2 vs modern SLM architectures.</span
+                      >
                     </div>
+                  </div>
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    class="size-4 shrink-0 text-neutral-300 transition-transform duration-150 group-hover/row:text-white group-open:rotate-180"
+                  >
+                    <path
+                      d="M4 6l4 4 4-4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </summary>
+                <div class="pl-10 pb-2 text-sm text-white">
+                  <div>
+                    Controlled, parameter-matched pretraining comparison between
+                    GPT-2 and modern small language model architectures (Qwen 3,
+                    Mini-LFM3, Sparse MoE) trained from scratch on FineWeb-Edu
+                    to compare validation loss and generation quality.
+                  </div>
+                  <div class="mt-1.5">
+                    [<a
+                      href="https://github.com/znydd/meow-former"
+                      class="text-blue-400 hover:underline"
+                      aria-label="Meow-former on GitHub"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >GitHub</a
+                    >]
+                  </div>
                 </div>
-                <div class="pl-3 pt-2">
-                    <div class="text-sm flex gap-2">
-                        <strong>- </strong>
-                        <div>Built a school website with notice publishing system
-                            without a database or
-                            backend to achieve $0 maintenance cost.
-                            [<a href="https://knsc.vercel.app/" class="text-blue-400 hover:underline" target="_blank"
-                                rel="noopener noreferrer" aria-label="School website">Link</a>]<br>
-                        </div>
+              </details>
+              <details class="group">
+                <summary
+                  class="group/row flex cursor-pointer list-none items-center justify-between gap-3 py-2 select-none [&::-webkit-details-marker]:hidden"
+                >
+                  <div class="flex min-w-0 items-center gap-3">
+                    <img
+                      src="./assets/images/chaotic-intelligence-logo.png"
+                      alt=""
+                      width="28"
+                      height="28"
+                      class="size-7 shrink-0 rounded-md object-cover"
+                    />
+                    <div class="min-w-0">
+                      <strong class="text-base text-white"
+                        >Chaotic Intelligence</strong
+                      >
+                      <span class="hidden text-neutral-500 sm:inline"> • </span>
+                      <span class="block text-sm text-neutral-200 sm:inline"
+                        >71M-param text-to-image diffusion model.</span
+                      >
                     </div>
+                  </div>
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    class="size-4 shrink-0 text-neutral-300 transition-transform duration-150 group-hover/row:text-white group-open:rotate-180"
+                  >
+                    <path
+                      d="M4 6l4 4 4-4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </summary>
+                <div class="pl-10 pb-2 text-sm text-white">
+                  <div>
+                    Trained a 71.3M-parameter text-to-image latent diffusion
+                    U-Net from scratch on 10,000 synthetic geometric shape pairs
+                    using frozen VAE, CLIP, classifier-free guidance, and DDIM
+                    sampling. Pretrained weights are on Hugging Face to download
+                    and run locally.
+                  </div>
+                  <div
+                    class="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1"
+                  >
+                    <span
+                      >[<a
+                        href="https://github.com/ZentResearch/chaotic-intelligence"
+                        class="text-blue-400 hover:underline"
+                        aria-label="Chaotic Intelligence on GitHub"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >GitHub</a
+                      >]</span
+                    >
+                    <span
+                      >[<a
+                        href="https://huggingface.co/znyd/text-to-shapeImage"
+                        class="text-blue-400 hover:underline"
+                        aria-label="Chaotic Intelligence weights on Hugging Face"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >Hugging Face</a
+                      >]</span
+                    >
+                  </div>
                 </div>
-                <div class="pl-3 pt-2">
-                    <div class="text-sm flex gap-2">
-                        <strong>- </strong>
-                        <div>Designed the core architecture and development workflows for
-                            an AI-assisted learning platform with interactive SVG animations. Currently in development.<br>
-                        </div>
+              </details>
+              <details class="group">
+                <summary
+                  class="group/row flex cursor-pointer list-none items-center justify-between gap-3 py-2 select-none [&::-webkit-details-marker]:hidden"
+                >
+                  <div class="flex min-w-0 items-center gap-3">
+                    <span
+                      aria-hidden="true"
+                      class="inline-flex size-7 shrink-0 items-center justify-center rounded-md border border-neutral-500 bg-neutral-900 text-xs font-bold text-white"
+                      >V</span
+                    >
+                    <div class="min-w-0">
+                      <strong class="text-base text-white"
+                        >Video Mammoth</strong
+                      >
+                      <span class="hidden text-neutral-500 sm:inline"> • </span>
+                      <span class="block text-sm text-neutral-200 sm:inline"
+                        >Long-video Q&amp;A harness for small VLMs.</span
+                      >
                     </div>
+                  </div>
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    class="size-4 shrink-0 text-neutral-300 transition-transform duration-150 group-hover/row:text-white group-open:rotate-180"
+                  >
+                    <path
+                      d="M4 6l4 4 4-4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </summary>
+                <div class="pl-10 pb-2 text-sm text-white">
+                  <div>
+                    We are trying to scale test-time compute on very small VLMs
+                    for long-horizon video understanding and QA, which will be
+                    used as an RL environment to enhance the model's in-context
+                    learning capability.
+                  </div>
+                  <div class="mt-1.5">
+                    [<a
+                      href="https://github.com/ZentResearch/video-mammoth"
+                      class="text-blue-400 hover:underline"
+                      aria-label="Video Mammoth on GitHub"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >GitHub</a
+                    >]
+                  </div>
                 </div>
-                <div class="pl-3 pt-2 text-sm">
-                    [<a href="https://qoarq.com" class="text-blue-400 hover:underline" target="_blank"
-                        rel="noopener noreferrer" aria-label="Qoarq live website">qoarq.com</a>]
+              </details>
+              <details class="group">
+                <summary
+                  class="group/row flex cursor-pointer list-none items-center justify-between gap-3 py-2 select-none [&::-webkit-details-marker]:hidden"
+                >
+                  <div class="flex min-w-0 items-center gap-3">
+                    <img
+                      src="./assets/images/khudrograd-logo.png"
+                      alt=""
+                      width="28"
+                      height="28"
+                      class="size-7 shrink-0 rounded-md object-contain"
+                    />
+                    <div class="min-w-0">
+                      <strong class="text-base text-white">Khudrograd</strong>
+                      <span class="hidden text-neutral-500 sm:inline"> • </span>
+                      <span class="block text-sm text-neutral-200 sm:inline"
+                        >Pure-Python autograd engine with graph
+                        visualization.</span
+                      >
+                    </div>
+                  </div>
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    class="size-4 shrink-0 text-neutral-300 transition-transform duration-150 group-hover/row:text-white group-open:rotate-180"
+                  >
+                    <path
+                      d="M4 6l4 4 4-4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </summary>
+                <div class="pl-10 pb-2 text-sm text-white">
+                  <div>
+                    A PyTorch-style autograd engine and neural network library
+                    built in pure Python with zero dependencies. Exports
+                    interactive computation graphs before and after training so
+                    you can inspect every gradient and weight update under the
+                    hood.
+                  </div>
+                  <div class="mt-1.5">
+                    [<a
+                      href="https://github.com/znydd/khudrograd"
+                      class="text-blue-400 hover:underline"
+                      aria-label="Khudrograd on GitHub"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >GitHub</a
+                    >]
+                  </div>
                 </div>
-            </details>
+              </details>
+              <details class="group">
+                <summary
+                  class="group/row flex cursor-pointer list-none items-center justify-between gap-3 py-2 select-none [&::-webkit-details-marker]:hidden"
+                >
+                  <div class="flex min-w-0 items-center gap-3">
+                    <span
+                      aria-hidden="true"
+                      class="inline-flex size-7 shrink-0 items-center justify-center rounded-md border border-neutral-500 bg-neutral-900 text-xs font-bold text-white"
+                      >E</span
+                    >
+                    <div class="min-w-0">
+                      <strong class="text-base text-white">EduCut</strong>
+                      <span class="hidden text-neutral-500 sm:inline"> • </span>
+                      <span class="block text-sm text-neutral-200 sm:inline"
+                        >Thesis on filtering distractions from lecture
+                        videos.</span
+                      >
+                    </div>
+                  </div>
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    class="size-4 shrink-0 text-neutral-300 transition-transform duration-150 group-hover/row:text-white group-open:rotate-180"
+                  >
+                    <path
+                      d="M4 6l4 4 4-4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </summary>
+                <div class="pl-10 pb-2 text-sm text-white">
+                  <div>
+                    My undergraduate thesis focused on detecting and removing
+                    irrelevant/distracting parts from hours long educational
+                    lectures.
+                  </div>
+                  <div
+                    class="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1"
+                  >
+                    <span
+                      >[<a
+                        href="https://github.com/znydd/edu-cut"
+                        class="text-blue-400 hover:underline"
+                        aria-label="EduCut on GitHub"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >GitHub</a
+                      >]</span
+                    >
+                    <span class="text-xs text-neutral-200"
+                      >(Undergraduate thesis)</span
+                    >
+                  </div>
+                </div>
+              </details>
+            </div>
+          </div>
+          <div
+            id="software-projects"
+            role="region"
+            aria-labelledby="software-projects-button"
+            class="col-start-1 row-start-1 min-w-0 pt-2"
+          >
+            <div class="space-y-1">
+              <details class="group">
+                <summary
+                  class="group/row flex cursor-pointer list-none items-center justify-between gap-3 py-2 select-none [&::-webkit-details-marker]:hidden"
+                >
+                  <div class="flex min-w-0 items-center gap-3">
+                    <img
+                      src="./assets/images/payra-logo.svg"
+                      alt=""
+                      width="28"
+                      height="28"
+                      class="size-7 shrink-0 rounded-md object-contain"
+                    />
+                    <div class="min-w-0">
+                      <strong class="text-base text-white">Payra</strong>
+                      <span class="hidden text-neutral-500 sm:inline"> • </span>
+                      <span class="block text-sm text-neutral-200 sm:inline"
+                        >Schedule personal SMS with AI for Bangladesh.</span
+                      >
+                    </div>
+                  </div>
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    class="size-4 shrink-0 text-neutral-300 transition-transform duration-150 group-hover/row:text-white group-open:rotate-180"
+                  >
+                    <path
+                      d="M4 6l4 4 4-4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </summary>
+                <div class="pl-10 pb-3 pt-1 text-sm text-white">
+                  <div
+                    class="relative overflow-hidden rounded-lg border border-neutral-700 bg-neutral-950"
+                  >
+                    <img
+                      src="./assets/images/payra_dark.png"
+                      alt="Payra dark mode preview"
+                      width="1914"
+                      height="1033"
+                      class="block h-auto w-full"
+                      loading="lazy"
+                    />
+                    <img
+                      src="./assets/images/payra_light.png"
+                      alt="Payra light mode preview"
+                      width="1914"
+                      height="1033"
+                      class="payra-theme-swap absolute inset-0 h-full w-full object-cover"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div class="mt-2.5">
+                    Schedule personal SMS in Bangladesh from the web or any AI
+                    agent via its built-in MCP server, delivered through an SMS
+                    API or a self-hosted Android SIM gateway.
+                  </div>
+                  <div
+                    class="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1"
+                  >
+                    <span
+                      >[<a
+                        href="https://trypayra.tech"
+                        class="text-blue-400 hover:underline"
+                        aria-label="Payra live link"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >trypayra.tech</a
+                      >]</span
+                    >
+                    <span
+                      >[<a
+                        href="https://github.com/BravikResearch/payra"
+                        class="text-blue-400 hover:underline"
+                        aria-label="Payra on GitHub"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >GitHub</a
+                      >]</span
+                    >
+                  </div>
+                </div>
+              </details>
+              <details class="group">
+                <summary
+                  class="group/row flex cursor-pointer list-none items-center justify-between gap-3 py-2 select-none [&::-webkit-details-marker]:hidden"
+                >
+                  <div class="flex min-w-0 items-center gap-3">
+                    <img
+                      src="./assets/images/meet-when-logo.png"
+                      alt=""
+                      width="28"
+                      height="28"
+                      class="size-7 shrink-0 rounded-md object-contain"
+                    />
+                    <div class="min-w-0">
+                      <strong class="text-base text-white">Meet When</strong>
+                      <span class="hidden text-neutral-500 sm:inline"> • </span>
+                      <span class="block text-sm text-neutral-200 sm:inline"
+                        >Offline-first free-time finder for BRACU
+                        students.</span
+                      >
+                    </div>
+                  </div>
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    class="size-4 shrink-0 text-neutral-300 transition-transform duration-150 group-hover/row:text-white group-open:rotate-180"
+                  >
+                    <path
+                      d="M4 6l4 4 4-4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </summary>
+                <div class="pl-10 pb-3 pt-1 text-sm text-white">
+                  <div
+                    class="flex justify-center overflow-hidden rounded-lg border border-neutral-700 bg-neutral-950 p-3"
+                  >
+                    <img
+                      src="./assets/images/meet-when.jpg"
+                      alt="Meet When app screenshot"
+                      width="1080"
+                      height="2160"
+                      class="max-h-96 w-auto rounded-md border border-neutral-800"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div class="mt-2.5">
+                    Offline-first PWA for BRACU students to share class routines
+                    and find common free time with local storage and no signup.
+                  </div>
+                  <div
+                    class="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1"
+                  >
+                    <span
+                      >[<a
+                        href="https://znyd.me/meet-when/"
+                        class="text-blue-400 hover:underline"
+                        aria-label="Meet When live link"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >Live Link</a
+                      >]</span
+                    >
+                    <span
+                      >[<a
+                        href="https://github.com/znydd/meet-when"
+                        class="text-blue-400 hover:underline"
+                        aria-label="Meet When on GitHub"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >GitHub</a
+                      >]</span
+                    >
+                  </div>
+                </div>
+              </details>
+              <details class="group">
+                <summary
+                  class="group/row flex cursor-pointer list-none items-center justify-between gap-3 py-2 select-none [&::-webkit-details-marker]:hidden"
+                >
+                  <div class="flex min-w-0 items-center gap-3">
+                    <img
+                      src="./assets/images/copy-gif-logo.png"
+                      alt=""
+                      width="28"
+                      height="28"
+                      class="size-7 shrink-0 rounded-md object-contain"
+                    />
+                    <div class="min-w-0">
+                      <strong class="text-base text-white">Copy Gif</strong>
+                      <span class="hidden text-neutral-500 sm:inline"> • </span>
+                      <span class="block text-sm text-neutral-200 sm:inline"
+                        >One-click GIF downloader for Google Images.</span
+                      >
+                    </div>
+                  </div>
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    class="size-4 shrink-0 text-neutral-300 transition-transform duration-150 group-hover/row:text-white group-open:rotate-180"
+                  >
+                    <path
+                      d="M4 6l4 4 4-4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </summary>
+                <div class="pl-10 pb-3 pt-1 text-sm text-white">
+                  <div
+                    class="overflow-hidden rounded-lg border border-neutral-700 bg-neutral-950"
+                  >
+                    <img
+                      src="./assets/images/copy_demo.gif"
+                      alt="Copy Gif extension demo"
+                      width="720"
+                      height="405"
+                      class="block h-auto w-full"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div class="mt-2.5">
+                    Chrome extension that downloads GIFs straight from Google
+                    Images previews in one click.
+                  </div>
+                  <div
+                    class="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1"
+                  >
+                    <span
+                      >[<a
+                        href="https://chromewebstore.google.com/detail/hmnhdleklmmicblegcjhnlkacbjngfgd"
+                        class="text-blue-400 hover:underline"
+                        aria-label="Copy Gif on Chrome Web Store"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >Live Link</a
+                      >]</span
+                    >
+                    <span
+                      >[<a
+                        href="https://github.com/znydd/copy-gif"
+                        class="text-blue-400 hover:underline"
+                        aria-label="Copy Gif on GitHub"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >GitHub</a
+                      >]</span
+                    >
+                  </div>
+                </div>
+              </details>
+              <details class="group">
+                <summary
+                  class="group/row flex cursor-pointer list-none items-center justify-between gap-3 py-2 select-none [&::-webkit-details-marker]:hidden"
+                >
+                  <div class="flex min-w-0 items-center gap-3">
+                    <img
+                      src="./assets/images/founder-mode-logo.png"
+                      alt=""
+                      width="28"
+                      height="28"
+                      class="size-7 shrink-0 rounded-md object-contain"
+                    />
+                    <div class="min-w-0">
+                      <strong class="text-base text-white">Founder Mode</strong>
+                      <span class="hidden text-neutral-500 sm:inline"> • </span>
+                      <span class="block text-sm text-neutral-200 sm:inline"
+                        >Site blocker that adds friction to distractions.</span
+                      >
+                    </div>
+                  </div>
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    class="size-4 shrink-0 text-neutral-300 transition-transform duration-150 group-hover/row:text-white group-open:rotate-180"
+                  >
+                    <path
+                      d="M4 6l4 4 4-4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </summary>
+                <div class="pl-10 pb-3 pt-1 text-sm text-white">
+                  <div
+                    class="overflow-hidden rounded-lg border border-neutral-700 bg-neutral-950"
+                  >
+                    <img
+                      src="./assets/images/founder_mode.png"
+                      alt="Founder Mode extension screenshot"
+                      width="1332"
+                      height="794"
+                      class="block h-auto w-full"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div class="mt-2.5">
+                    Chrome extension that hides short-form feeds, blocks
+                    distracting URLs, and adds friction before unblocking.
+                  </div>
+                  <div
+                    class="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1"
+                  >
+                    <span
+                      >[<a
+                        href="https://chromewebstore.google.com/detail/kfpmbjjnpbhmdadpefabjfcmgdpgmegf"
+                        class="text-blue-400 hover:underline"
+                        aria-label="Founder Mode on Chrome Web Store"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >Live Link</a
+                      >]</span
+                    >
+                    <span
+                      >[<a
+                        href="https://github.com/znydd/founder-mode"
+                        class="text-blue-400 hover:underline"
+                        aria-label="Founder Mode on GitHub"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >GitHub</a
+                      >]</span
+                    >
+                  </div>
+                </div>
+              </details>
+              <details class="group">
+                <summary
+                  class="group/row flex cursor-pointer list-none items-center justify-between gap-3 py-2 select-none [&::-webkit-details-marker]:hidden"
+                >
+                  <div class="flex min-w-0 items-center gap-3">
+                    <img
+                      src="./assets/images/bongo-vromon-logo.svg"
+                      alt=""
+                      width="28"
+                      height="28"
+                      class="size-7 shrink-0 rounded-md object-contain"
+                    />
+                    <div class="min-w-0">
+                      <strong class="text-base text-white">Bongo Vromon</strong>
+                      <span class="hidden text-neutral-500 sm:inline"> • </span>
+                      <span class="block text-sm text-neutral-200 sm:inline"
+                        >AI-powered Bangladesh travel &amp; community
+                        platform.</span
+                      >
+                    </div>
+                  </div>
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    class="size-4 shrink-0 text-neutral-300 transition-transform duration-150 group-hover/row:text-white group-open:rotate-180"
+                  >
+                    <path
+                      d="M4 6l4 4 4-4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </summary>
+                <div class="pl-10 pb-2 text-sm text-white">
+                  <div>
+                    Built a Bangladesh travel platform with destination
+                    discovery, community reviews, travel buddy trips, and an AI
+                    assistant grounded in place and review data.
+                  </div>
+                  <div
+                    class="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1"
+                  >
+                    <span
+                      >[<a
+                        href="https://github.com/znydd/bongo-vromon"
+                        class="text-blue-400 hover:underline"
+                        aria-label="Bongo Vromon on GitHub"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >GitHub</a
+                      >]</span
+                    >
+                    <span class="text-xs text-neutral-200"
+                      >⭐ Selected for BRAC University Project Showcase.</span
+                    >
+                  </div>
+                </div>
+              </details>
+            </div>
+            <div class="pt-6">
+              <div class="pb-1 text-lg">
+                <strong>University Projects</strong>
+                <span class="ml-2 text-xs">(Not maintained)</span>
+              </div>
+              <div class="text-sm">
+                <div>
+                  [<a
+                    href="https://github.com/znydd/pawsit"
+                    class="text-blue-400 hover:underline"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >PawSit</a
+                  >] — Connects pet owners with sitters who also own pets.
+                </div>
+                <div>
+                  [<a
+                    href="https://github.com/znydd/urbanmatrix"
+                    class="text-blue-400 hover:underline"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >UrbanMatrix</a
+                  >] — A citizen portal for bills, documents, and issue
+                  reporting.
+                </div>
+                <div>
+                  [<a
+                    href="https://github.com/znydd/snacksNrelax"
+                    class="text-blue-400 hover:underline"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >SnacksNRelax</a
+                  >] — A hub for your favorite creators’ content.
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
-
-        <!-- Projects-->
-        <div id="Projects">
-            <div class="pt-8 pb-1.5 grid grid-cols-3 gap-2 font-bold text-xs sm:flex sm:flex-wrap sm:gap-3 sm:text-lg"
-                role="group" aria-label="Project categories">
-                <button id="software-projects-button" type="button" aria-controls="software-projects"
-                    aria-pressed="true" class="min-h-11 cursor-pointer border-2 border-white px-2 py-1.5 hover:bg-white hover:text-black
-                        aria-pressed:bg-white aria-pressed:text-black active:translate-x-0.5 active:translate-y-0.5">
-                    SOFTWARE PROJECTS
-                </button>
-                <button id="research-projects-button" type="button" aria-controls="research-projects"
-                    aria-pressed="false" class="min-h-11 cursor-pointer border-2 border-white px-2 py-1.5 hover:bg-white hover:text-black
-                        aria-pressed:bg-white aria-pressed:text-black active:translate-x-0.5 active:translate-y-0.5">
-                    RESEARCH PROJECTS
-                </button>
-                <button id="ongoing-projects-button" type="button" aria-controls="ongoing-projects"
-                    aria-pressed="false" class="min-h-11 cursor-pointer border-2 border-white px-2 py-1.5 hover:bg-white hover:text-black
-                        aria-pressed:bg-white aria-pressed:text-black active:translate-x-0.5 active:translate-y-0.5">
-                    ONGOING PROJECTS
-                </button>
-            </div>
-            <div class="grid">
-                <div id="ongoing-projects" role="region" aria-labelledby="ongoing-projects-button"
-                    class="col-start-1 row-start-1 min-w-0 pt-2 invisible pointer-events-none select-none"
-                    aria-hidden="true" inert>
-                    <div class="space-y-1">
-                        <details class="group">
-                            <summary
-                                class="group/row flex cursor-pointer list-none items-center justify-between gap-3 py-2 select-none [&::-webkit-details-marker]:hidden">
-                                <div class="flex min-w-0 items-center gap-3">
-                                    <span aria-hidden="true"
-                                        class="inline-flex size-7 shrink-0 items-center justify-center rounded-md border border-neutral-500 bg-neutral-900 text-xs font-bold text-white">B</span>
-                                    <div class="min-w-0">
-                                        <strong class="text-base text-white">Bornik</strong>
-                                        <span class="hidden text-neutral-500 sm:inline"> • </span>
-                                        <span class="block text-sm text-neutral-200 sm:inline">Bengali speech-to-text
-                                            for regional dialects.</span>
-                                    </div>
-                                </div>
-                                <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor"
-                                    stroke-width="1.5"
-                                    class="size-4 shrink-0 text-neutral-300 transition-transform duration-150 group-hover/row:text-white group-open:rotate-180">
-                                    <path d="M4 6l4 4 4-4" stroke-linecap="round" stroke-linejoin="round" />
-                                </svg>
-                            </summary>
-                            <div class="pl-10 pb-2 text-sm text-white">
-                                <div>
-                                    Bengali speech-to-text model focused on regional dialects.
-                                </div>
-                                <div class="mt-1.5">
-                                    [<a href="https://github.com/ZentResearch/bornik"
-                                        class="text-blue-400 hover:underline" aria-label="Bornik on GitHub"
-                                        target="_blank" rel="noopener noreferrer">GitHub</a>]
-                                </div>
-                            </div>
-                        </details>
-                    </div>
-                </div>
-                <div id="research-projects" role="region" aria-labelledby="research-projects-button"
-                    class="col-start-1 row-start-1 min-w-0 pt-2 invisible pointer-events-none select-none"
-                    aria-hidden="true" inert>
-                    <div class="space-y-1">
-                        <details class="group">
-                            <summary
-                                class="group/row flex cursor-pointer list-none items-center justify-between gap-3 py-2 select-none [&::-webkit-details-marker]:hidden">
-                                <div class="flex min-w-0 items-center gap-3">
-                                    <span aria-hidden="true"
-                                        class="inline-flex size-7 shrink-0 items-center justify-center rounded-md border border-neutral-500 bg-neutral-900 text-xs font-bold text-white">M</span>
-                                    <div class="min-w-0">
-                                        <strong class="text-base text-white">Meow-former</strong>
-                                        <span class="hidden text-neutral-500 sm:inline"> • </span>
-                                        <span class="block text-sm text-neutral-200 sm:inline">Pretraining GPT-2 vs
-                                            modern SLM architectures.</span>
-                                    </div>
-                                </div>
-                                <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor"
-                                    stroke-width="1.5"
-                                    class="size-4 shrink-0 text-neutral-300 transition-transform duration-150 group-hover/row:text-white group-open:rotate-180">
-                                    <path d="M4 6l4 4 4-4" stroke-linecap="round" stroke-linejoin="round" />
-                                </svg>
-                            </summary>
-                            <div class="pl-10 pb-2 text-sm text-white">
-                                <div>
-                                    Controlled, parameter-matched pretraining comparison between GPT-2 and modern small
-                                    language model architectures (Qwen 3, Mini-LFM3, Sparse MoE) trained from scratch on
-                                    FineWeb-Edu to compare validation loss and generation quality.
-                                </div>
-                                <div class="mt-1.5">
-                                    [<a href="https://github.com/znydd/meow-former"
-                                        class="text-blue-400 hover:underline" aria-label="Meow-former on GitHub"
-                                        target="_blank" rel="noopener noreferrer">GitHub</a>]
-                                </div>
-                            </div>
-                        </details>
-                        <details class="group">
-                            <summary
-                                class="group/row flex cursor-pointer list-none items-center justify-between gap-3 py-2 select-none [&::-webkit-details-marker]:hidden">
-                                <div class="flex min-w-0 items-center gap-3">
-                                    <img src="./assets/images/chaotic-intelligence-logo.png" alt="" width="28"
-                                        height="28" class="size-7 shrink-0 rounded-md object-cover">
-                                    <div class="min-w-0">
-                                        <strong class="text-base text-white">Chaotic Intelligence</strong>
-                                        <span class="hidden text-neutral-500 sm:inline"> • </span>
-                                        <span class="block text-sm text-neutral-200 sm:inline">71M-param text-to-image
-                                            diffusion model.</span>
-                                    </div>
-                                </div>
-                                <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor"
-                                    stroke-width="1.5"
-                                    class="size-4 shrink-0 text-neutral-300 transition-transform duration-150 group-hover/row:text-white group-open:rotate-180">
-                                    <path d="M4 6l4 4 4-4" stroke-linecap="round" stroke-linejoin="round" />
-                                </svg>
-                            </summary>
-                            <div class="pl-10 pb-2 text-sm text-white">
-                                <div>
-                                    Trained a 71.3M-parameter text-to-image latent diffusion U-Net from scratch on
-                                    10,000 synthetic geometric shape pairs using frozen VAE, CLIP, classifier-free
-                                    guidance, and DDIM sampling. Pretrained weights are on Hugging Face to download and
-                                    run locally.
-                                </div>
-                                <div class="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1">
-                                    <span>[<a href="https://github.com/ZentResearch/chaotic-intelligence"
-                                            class="text-blue-400 hover:underline"
-                                            aria-label="Chaotic Intelligence on GitHub" target="_blank"
-                                            rel="noopener noreferrer">GitHub</a>]</span>
-                                    <span>[<a href="https://huggingface.co/znyd/text-to-shapeImage"
-                                            class="text-blue-400 hover:underline"
-                                            aria-label="Chaotic Intelligence weights on Hugging Face" target="_blank"
-                                            rel="noopener noreferrer">Hugging Face</a>]</span>
-                                </div>
-                            </div>
-                        </details>
-                        <details class="group">
-                            <summary
-                                class="group/row flex cursor-pointer list-none items-center justify-between gap-3 py-2 select-none [&::-webkit-details-marker]:hidden">
-                                <div class="flex min-w-0 items-center gap-3">
-                                    <span aria-hidden="true"
-                                        class="inline-flex size-7 shrink-0 items-center justify-center rounded-md border border-neutral-500 bg-neutral-900 text-xs font-bold text-white">V</span>
-                                    <div class="min-w-0">
-                                        <strong class="text-base text-white">Video Mammoth</strong>
-                                        <span class="hidden text-neutral-500 sm:inline"> • </span>
-                                        <span class="block text-sm text-neutral-200 sm:inline">Long-video Q&amp;A
-                                            harness for small VLMs.</span>
-                                    </div>
-                                </div>
-                                <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor"
-                                    stroke-width="1.5"
-                                    class="size-4 shrink-0 text-neutral-300 transition-transform duration-150 group-hover/row:text-white group-open:rotate-180">
-                                    <path d="M4 6l4 4 4-4" stroke-linecap="round" stroke-linejoin="round" />
-                                </svg>
-                            </summary>
-                            <div class="pl-10 pb-2 text-sm text-white">
-                                <div>
-                                    We are trying to scale test-time compute on very small VLMs for long-horizon video
-                                    understanding and QA, which will be used as an RL environment to enhance the
-                                    model's in-context learning capability.
-                                </div>
-                                <div class="mt-1.5">
-                                    [<a href="https://github.com/ZentResearch/video-mammoth"
-                                        class="text-blue-400 hover:underline" aria-label="Video Mammoth on GitHub"
-                                        target="_blank" rel="noopener noreferrer">GitHub</a>]
-                                </div>
-                            </div>
-                        </details>
-                        <details class="group">
-                            <summary
-                                class="group/row flex cursor-pointer list-none items-center justify-between gap-3 py-2 select-none [&::-webkit-details-marker]:hidden">
-                                <div class="flex min-w-0 items-center gap-3">
-                                    <img src="./assets/images/khudrograd-logo.png" alt="" width="28" height="28"
-                                        class="size-7 shrink-0 rounded-md object-contain">
-                                    <div class="min-w-0">
-                                        <strong class="text-base text-white">Khudrograd</strong>
-                                        <span class="hidden text-neutral-500 sm:inline"> • </span>
-                                        <span class="block text-sm text-neutral-200 sm:inline">Pure-Python autograd
-                                            engine with graph visualization.</span>
-                                    </div>
-                                </div>
-                                <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor"
-                                    stroke-width="1.5"
-                                    class="size-4 shrink-0 text-neutral-300 transition-transform duration-150 group-hover/row:text-white group-open:rotate-180">
-                                    <path d="M4 6l4 4 4-4" stroke-linecap="round" stroke-linejoin="round" />
-                                </svg>
-                            </summary>
-                            <div class="pl-10 pb-2 text-sm text-white">
-                                <div>
-                                    A PyTorch-style autograd engine and neural network library built in pure Python with
-                                    zero dependencies. Exports interactive computation graphs before and after training
-                                    so you can inspect every gradient and weight update under the hood.
-                                </div>
-                                <div class="mt-1.5">
-                                    [<a href="https://github.com/znydd/khudrograd"
-                                        class="text-blue-400 hover:underline" aria-label="Khudrograd on GitHub"
-                                        target="_blank" rel="noopener noreferrer">GitHub</a>]
-                                </div>
-                            </div>
-                        </details>
-                        <details class="group">
-                            <summary
-                                class="group/row flex cursor-pointer list-none items-center justify-between gap-3 py-2 select-none [&::-webkit-details-marker]:hidden">
-                                <div class="flex min-w-0 items-center gap-3">
-                                    <span aria-hidden="true"
-                                        class="inline-flex size-7 shrink-0 items-center justify-center rounded-md border border-neutral-500 bg-neutral-900 text-xs font-bold text-white">E</span>
-                                    <div class="min-w-0">
-                                        <strong class="text-base text-white">EduCut</strong>
-                                        <span class="hidden text-neutral-500 sm:inline"> • </span>
-                                        <span class="block text-sm text-neutral-200 sm:inline">Thesis on filtering
-                                            distractions from lecture videos.</span>
-                                    </div>
-                                </div>
-                                <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor"
-                                    stroke-width="1.5"
-                                    class="size-4 shrink-0 text-neutral-300 transition-transform duration-150 group-hover/row:text-white group-open:rotate-180">
-                                    <path d="M4 6l4 4 4-4" stroke-linecap="round" stroke-linejoin="round" />
-                                </svg>
-                            </summary>
-                            <div class="pl-10 pb-2 text-sm text-white">
-                                <div>
-                                    My undergraduate thesis focused on detecting and removing irrelevant/distracting
-                                    parts from hours long educational lectures.
-                                </div>
-                                <div class="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1">
-                                    <span>[<a href="https://github.com/znydd/edu-cut"
-                                            class="text-blue-400 hover:underline" aria-label="EduCut on GitHub"
-                                            target="_blank" rel="noopener noreferrer">GitHub</a>]</span>
-                                    <span class="text-xs text-neutral-200">(Undergraduate thesis)</span>
-                                </div>
-                            </div>
-                        </details>
-                    </div>
-                </div>
-            <div id="software-projects" role="region" aria-labelledby="software-projects-button"
-                class="col-start-1 row-start-1 min-w-0 pt-2">
-                <div class="space-y-1">
-                    <details class="group">
-                        <summary
-                            class="group/row flex cursor-pointer list-none items-center justify-between gap-3 py-2 select-none [&::-webkit-details-marker]:hidden">
-                            <div class="flex min-w-0 items-center gap-3">
-                                <img src="./assets/images/payra-logo.svg" alt="" width="28" height="28"
-                                    class="size-7 shrink-0 rounded-md object-contain">
-                                <div class="min-w-0">
-                                    <strong class="text-base text-white">Payra</strong>
-                                    <span class="hidden text-neutral-500 sm:inline"> • </span>
-                                    <span class="block text-sm text-neutral-200 sm:inline">Schedule personal SMS with AI
-                                        for Bangladesh.</span>
-                                </div>
-                            </div>
-                            <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor"
-                                stroke-width="1.5"
-                                class="size-4 shrink-0 text-neutral-300 transition-transform duration-150 group-hover/row:text-white group-open:rotate-180">
-                                <path d="M4 6l4 4 4-4" stroke-linecap="round" stroke-linejoin="round" />
-                            </svg>
-                        </summary>
-                        <div class="pl-10 pb-3 pt-1 text-sm text-white">
-                            <div
-                                class="relative overflow-hidden rounded-lg border border-neutral-700 bg-neutral-950">
-                                <img src="./assets/images/payra_dark.png" alt="Payra dark mode preview" width="1914"
-                                    height="1033" class="block h-auto w-full" loading="lazy">
-                                <img src="./assets/images/payra_light.png" alt="Payra light mode preview" width="1914"
-                                    height="1033"
-                                    class="payra-theme-swap absolute inset-0 h-full w-full object-cover"
-                                    loading="lazy">
-                            </div>
-                            <div class="mt-2.5">
-                                Schedule personal SMS in Bangladesh from the web or any AI agent via its built-in MCP
-                                server, delivered through an SMS API or a self-hosted Android SIM gateway.
-                            </div>
-                            <div class="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1">
-                                <span>[<a href="https://payra.znyd.me" class="text-blue-400 hover:underline"
-                                        aria-label="Payra live link" target="_blank"
-                                        rel="noopener noreferrer">Live Link</a>]</span>
-                                <span>[<a href="https://github.com/BravikResearch/payra"
-                                        class="text-blue-400 hover:underline" aria-label="Payra on GitHub"
-                                        target="_blank" rel="noopener noreferrer">GitHub</a>]</span>
-                            </div>
-                        </div>
-                    </details>
-                    <details class="group">
-                        <summary
-                            class="group/row flex cursor-pointer list-none items-center justify-between gap-3 py-2 select-none [&::-webkit-details-marker]:hidden">
-                            <div class="flex min-w-0 items-center gap-3">
-                                <img src="./assets/images/meet-when-logo.png" alt="" width="28" height="28"
-                                    class="size-7 shrink-0 rounded-md object-contain">
-                                <div class="min-w-0">
-                                    <strong class="text-base text-white">Meet When</strong>
-                                    <span class="hidden text-neutral-500 sm:inline"> • </span>
-                                    <span class="block text-sm text-neutral-200 sm:inline">Offline-first free-time
-                                        finder for BRACU students.</span>
-                                </div>
-                            </div>
-                            <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor"
-                                stroke-width="1.5"
-                                class="size-4 shrink-0 text-neutral-300 transition-transform duration-150 group-hover/row:text-white group-open:rotate-180">
-                                <path d="M4 6l4 4 4-4" stroke-linecap="round" stroke-linejoin="round" />
-                            </svg>
-                        </summary>
-                        <div class="pl-10 pb-3 pt-1 text-sm text-white">
-                            <div
-                                class="flex justify-center overflow-hidden rounded-lg border border-neutral-700 bg-neutral-950 p-3">
-                                <img src="./assets/images/meet-when.jpg" alt="Meet When app screenshot" width="1080"
-                                    height="2160" class="max-h-96 w-auto rounded-md border border-neutral-800"
-                                    loading="lazy">
-                            </div>
-                            <div class="mt-2.5">
-                                Offline-first PWA for BRACU students to share class routines and find common free time
-                                with local storage and no signup.
-                            </div>
-                            <div class="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1">
-                                <span>[<a href="https://znyd.me/meet-when/" class="text-blue-400 hover:underline"
-                                        aria-label="Meet When live link" target="_blank"
-                                        rel="noopener noreferrer">Live Link</a>]</span>
-                                <span>[<a href="https://github.com/znydd/meet-when"
-                                        class="text-blue-400 hover:underline" aria-label="Meet When on GitHub"
-                                        target="_blank" rel="noopener noreferrer">GitHub</a>]</span>
-                            </div>
-                        </div>
-                    </details>
-                    <details class="group">
-                        <summary
-                            class="group/row flex cursor-pointer list-none items-center justify-between gap-3 py-2 select-none [&::-webkit-details-marker]:hidden">
-                            <div class="flex min-w-0 items-center gap-3">
-                                <img src="./assets/images/copy-gif-logo.png" alt="" width="28" height="28"
-                                    class="size-7 shrink-0 rounded-md object-contain">
-                                <div class="min-w-0">
-                                    <strong class="text-base text-white">Copy Gif</strong>
-                                    <span class="hidden text-neutral-500 sm:inline"> • </span>
-                                    <span class="block text-sm text-neutral-200 sm:inline">One-click GIF downloader for
-                                        Google Images.</span>
-                                </div>
-                            </div>
-                            <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor"
-                                stroke-width="1.5"
-                                class="size-4 shrink-0 text-neutral-300 transition-transform duration-150 group-hover/row:text-white group-open:rotate-180">
-                                <path d="M4 6l4 4 4-4" stroke-linecap="round" stroke-linejoin="round" />
-                            </svg>
-                        </summary>
-                        <div class="pl-10 pb-3 pt-1 text-sm text-white">
-                            <div class="overflow-hidden rounded-lg border border-neutral-700 bg-neutral-950">
-                                <img src="./assets/images/copy_demo.gif" alt="Copy Gif extension demo" width="720"
-                                    height="405" class="block h-auto w-full" loading="lazy">
-                            </div>
-                            <div class="mt-2.5">
-                                Chrome extension that downloads GIFs straight from Google Images previews in one click.
-                            </div>
-                            <div class="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1">
-                                <span>[<a
-                                        href="https://chromewebstore.google.com/detail/hmnhdleklmmicblegcjhnlkacbjngfgd"
-                                        class="text-blue-400 hover:underline" aria-label="Copy Gif on Chrome Web Store"
-                                        target="_blank" rel="noopener noreferrer">Live Link</a>]</span>
-                                <span>[<a href="https://github.com/znydd/copy-gif"
-                                        class="text-blue-400 hover:underline" aria-label="Copy Gif on GitHub"
-                                        target="_blank" rel="noopener noreferrer">GitHub</a>]</span>
-                            </div>
-                        </div>
-                    </details>
-                    <details class="group">
-                        <summary
-                            class="group/row flex cursor-pointer list-none items-center justify-between gap-3 py-2 select-none [&::-webkit-details-marker]:hidden">
-                            <div class="flex min-w-0 items-center gap-3">
-                                <img src="./assets/images/founder-mode-logo.png" alt="" width="28" height="28"
-                                    class="size-7 shrink-0 rounded-md object-contain">
-                                <div class="min-w-0">
-                                    <strong class="text-base text-white">Founder Mode</strong>
-                                    <span class="hidden text-neutral-500 sm:inline"> • </span>
-                                    <span class="block text-sm text-neutral-200 sm:inline">Site blocker that adds
-                                        friction to distractions.</span>
-                                </div>
-                            </div>
-                            <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor"
-                                stroke-width="1.5"
-                                class="size-4 shrink-0 text-neutral-300 transition-transform duration-150 group-hover/row:text-white group-open:rotate-180">
-                                <path d="M4 6l4 4 4-4" stroke-linecap="round" stroke-linejoin="round" />
-                            </svg>
-                        </summary>
-                        <div class="pl-10 pb-3 pt-1 text-sm text-white">
-                            <div class="overflow-hidden rounded-lg border border-neutral-700 bg-neutral-950">
-                                <img src="./assets/images/founder_mode.png" alt="Founder Mode extension screenshot"
-                                    width="1332" height="794" class="block h-auto w-full" loading="lazy">
-                            </div>
-                            <div class="mt-2.5">
-                                Chrome extension that hides short-form feeds, blocks distracting URLs, and adds
-                                friction before unblocking.
-                            </div>
-                            <div class="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1">
-                                <span>[<a
-                                        href="https://chromewebstore.google.com/detail/kfpmbjjnpbhmdadpefabjfcmgdpgmegf"
-                                        class="text-blue-400 hover:underline"
-                                        aria-label="Founder Mode on Chrome Web Store" target="_blank"
-                                        rel="noopener noreferrer">Live Link</a>]</span>
-                                <span>[<a href="https://github.com/znydd/founder-mode"
-                                        class="text-blue-400 hover:underline" aria-label="Founder Mode on GitHub"
-                                        target="_blank" rel="noopener noreferrer">GitHub</a>]</span>
-                            </div>
-                        </div>
-                    </details>
-                    <details class="group">
-                        <summary
-                            class="group/row flex cursor-pointer list-none items-center justify-between gap-3 py-2 select-none [&::-webkit-details-marker]:hidden">
-                            <div class="flex min-w-0 items-center gap-3">
-                                <img src="./assets/images/bongo-vromon-logo.svg" alt="" width="28" height="28"
-                                    class="size-7 shrink-0 rounded-md object-contain">
-                                <div class="min-w-0">
-                                    <strong class="text-base text-white">Bongo Vromon</strong>
-                                    <span class="hidden text-neutral-500 sm:inline"> • </span>
-                                    <span class="block text-sm text-neutral-200 sm:inline">AI-powered Bangladesh travel
-                                        &amp; community platform.</span>
-                                </div>
-                            </div>
-                            <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor"
-                                stroke-width="1.5"
-                                class="size-4 shrink-0 text-neutral-300 transition-transform duration-150 group-hover/row:text-white group-open:rotate-180">
-                                <path d="M4 6l4 4 4-4" stroke-linecap="round" stroke-linejoin="round" />
-                            </svg>
-                        </summary>
-                        <div class="pl-10 pb-2 text-sm text-white">
-                            <div>
-                                Built a Bangladesh travel platform with destination discovery, community reviews, travel
-                                buddy trips, and an AI assistant grounded in place and review data.
-                            </div>
-                            <div class="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1">
-                                <span>[<a href="https://github.com/znydd/bongo-vromon"
-                                        class="text-blue-400 hover:underline" aria-label="Bongo Vromon on GitHub"
-                                        target="_blank" rel="noopener noreferrer">GitHub</a>]</span>
-                                <span class="text-xs text-neutral-200">⭐ Selected for BRAC University Project
-                                    Showcase.</span>
-                            </div>
-                        </div>
-                    </details>
-                </div>
-                <div class="pt-6">
-                    <div class="pb-1 text-lg">
-                        <strong>University Projects</strong>
-                        <span class="ml-2 text-xs">(Not maintained)</span>
-                    </div>
-                    <div class="text-sm">
-                        <div>[<a href="https://github.com/znydd/pawsit" class="text-blue-400 hover:underline"
-                                target="_blank" rel="noopener noreferrer">PawSit</a>] — Connects pet owners with sitters
-                            who also own pets.</div>
-                        <div>[<a href="https://github.com/znydd/urbanmatrix" class="text-blue-400 hover:underline"
-                                target="_blank" rel="noopener noreferrer">UrbanMatrix</a>] — A citizen portal for bills,
-                            documents, and issue reporting.</div>
-                        <div>[<a href="https://github.com/znydd/snacksNrelax" class="text-blue-400 hover:underline"
-                                target="_blank" rel="noopener noreferrer">SnacksNRelax</a>] — A hub for your favorite
-                            creators’ content.</div>
-                    </div>
-                </div>
-            </div>
-            </div>
+      </div>
+      <!-- Footer-->
+      <footer class="mt-12 border-t-2 border-white pt-4 text-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span>© 2026 Jonayed Kader Nabil</span>
+          <span
+            >Contact: [<a
+              href="mailto:znyd.mail@gmail.com"
+              class="text-blue-400 hover:underline"
+              target="_blank"
+              rel="noopener noreferrer"
+              >znyd.mail@gmail.com</a
+            >]</span
+          >
         </div>
-        <!-- Footer-->
-        <footer class="mt-12 border-t-2 border-white pt-4 text-sm">
-            <div class="flex flex-wrap items-center justify-between gap-2">
-                <span>© 2026 Jonayed Kader Nabil</span>
-                <span>Contact: [<a href="mailto:znyd.mail@gmail.com" class="text-blue-400 hover:underline"
-                        target="_blank" rel="noopener noreferrer">znyd.mail@gmail.com</a>]</span>
-            </div>
-            <div class="mt-2">
-                Design Inspiration: [<a href="https://github.com/owickstrom/the-monospace-web/"
-                    class="text-blue-400 hover:underline" target="_blank" rel="noopener noreferrer">The Monospace
-                    Web</a>].
-            </div>
-        </footer>
+        <div class="mt-2">
+          Design Inspiration: [<a
+            href="https://github.com/owickstrom/the-monospace-web/"
+            class="text-blue-400 hover:underline"
+            target="_blank"
+            rel="noopener noreferrer"
+            >The Monospace Web</a
+          >].
+        </div>
+      </footer>
     </div>
-
-
-</body>
-
+  </body>
 </html>
